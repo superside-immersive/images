@@ -1,0 +1,422 @@
+LAMINAR
+
+
+	MANUEL PALENQUE	📍 Buenos Aires · Argentina
+Reclaiming Time: A Digital Mediation of Landscape and Collective Interaction
+
+
+
+
+1
+
+
+	MANUEL PALENQUE	📍 Buenos Aires · Argentina
+
+
+
+
+2
+
+LAMINAR is a collaborative audiovisual installation set in nature that draws from the physics of "laminar flow" to propose a new model for creative wandering. Acting as an analogy for clearing the cognitive turbulence caused by constant technological acceleration, we seek to appropriate hegemonic AI tools to absorb friction rather than amplify it. This approach transforms technology into a tool that enables a smooth, uninterrupted creative flow for the community.
+Defined as much by its process as its result, the work is developed through co-creation with local residents. It operates as a living laboratory where collective participation shapes the artwork, turning the landscape into a responsive ecosystem where screens and sound react to the body’s natural rhythm. By reclaiming a state of unhurried presence, the project stands as a living testament for future intersections, illustrating how creative technology can meaningfully dialogue with local tradition.
+The installation manifests the Vagar ethos through a "laminar ethics": a conscious refusal to interrupt, collide, or accelerate. It invites a mode of being-in-the-world where the territory is inhabited without predetermined goals, honoring the quiet power of the pause.
+3
+
+NEW MEDIA
+artistic field
+
+As a hybrid New Media artistic practice, the project brings together interactive technologies, artificial intelligence, and embodied, site-specific forms to create a living ecosystem where digital systems and human presence operate in continuous dialogue. Technology functions as a relational and sensitive medium, amplifying gestures, rhythms, and local presences while enabling the reinterpretation of traditional artistic expressions through digital processes. Through real-time interaction between bodies and computational systems, the project engages with contemporary European concerns through the lens of VAGAR, proposing an open-ended way of inhabiting time and space that is deeply connected to the territorial and cultural identity of the Alentejo..
+Preferred type of presentation space
+NATURAL SPACES
+HERITAGE BUILDINGS
+
+LAMINAR prioritises natural spaces for their ability to host slow, situated experiences aligned with vagar, integrating environmental variables as active components through reversible, low-impact interventions. As a second option, heritage buildings provide a powerful architectural and symbolic context, enabling non-invasive installations that enhance cultural mediation while offering controlled conditions for implementation and evaluation.
+
+Preferred type of presentation space
+
+
+4
+
+LAMINAR
+
+
+Artistic field New Media · Live arts · Interactive audiovisual installation · Public art
+Artist / Artistic direction Manuel Palenque (Buenos Aires, Argentina)
+Artistic team Martín López Palermo, Lolo Armendariz, Juan Cesali Maidana, Agustín Colli, Ivana Lombroni
+Artistic intervention A multi-channel, generative audiovisual installation activated through public presence, movement, and wandering.
+Preferred presentation spaces
+Natural environments
+Heritage buildings (through reversible, non-invasive interventions)
+
+Artistic Project Overview
+Duration
+Pre-production and methodological design: 3 months
+On-site implementation and public activation: 10 days
+Option of TransferabilityYes 
+Budget requested€60,000
+Co-financing€16,000
+Total project cost€76,000
+
+
+
+
+
+Preferred type of presentation space
+
+
+5
+
+The State of Order In physics, Laminar Flow occurs when a fluid travels in smooth, parallel layers that do not mix. It represents a state of maximum efficiency and minimum friction.
+** The Velocity Threshold** Speed is the catalyst for chaos. When velocity is forced beyond a critical point, the flow breaks into Turbulence—a disordered state of eddies and conflicting currents.
+Efficiency, Not Rigidity This flow is not defined by a rigid, linear path, but by the absence of waste. It is a journey where the fluid moves forward without dispersing its energy sideways, ensuring the voyage itself remains pure.
+THE PHYSICS ORIGIN
+FLUID DYNAMICS: LAMINAR VS. TURBULENT
+
+
+
+Preferred type of presentation space
+
+
+6
+
+The Context: Mental Turbulence We live in an era of acceleration. AI, hyper-connectivity, and digital noise push our collective consciousness beyond the critical velocity threshold, creating constant cognitive friction.
+Applying 'Vagar' as Physics We propose deceleration as a structural necessity. By reducing the speed of interaction, we restore the "Laminar" state to the mind—a space of "Vagar" (availability) where thought can travel without collision.
+A Journey Without Waste The installation creates an environment for efficient wandering. It does not force a linear narrative but allows the viewer's attention to glide naturally between the digital art and the Alentejo landscape, eliminating the waste of distraction.
+
+THE ARTISTIC PROPOSAL
+COGNITIVE LAMINAR FLOW
+
+
+
+
+Preferred type of presentation space
+
+
+7
+
+
+Artistic team
+
+
+
+
+8
+
+Creative Technologist and Visual Artist with over 15 years of experience specializing in immersive audiovisual experiences and interactive installations. His work bridges the gap between artistic expression and advanced technology, maintaining a dual career as both a high-level industry innovator and a prolific performer. Currently, he serves as Senior Creative Technologist at Superside, leading immersive projects for global tech leaders such as Meta, Microsoft, NVIDIA, and Reddit.
+As an artist and educator, Manuel has developed an extensive international trajectory, performing, exhibiting, and leading workshops in major cultural hubs including Tokyo, Hong Kong, Berlin, Barcelona, Bogotá, and Mexico City. His background includes directing technical video systems for large-scale shows like Fuerza Bruta and developing interactive experiences for Cirque du Soleil and the World Economic Forum.
+He is the cofounder and coordinator of DATARAIZ.io, a platform dedicated to the intersection of art, science, and technology. His current practice focuses on the integration of Generative AI, WebXR, and real-time engines, consistently pushing the boundaries of human interaction within digital and physical environments.
+ https://drive.google.com/file/d/1kLrnObQFyhzh26G9HhrdDi8vIFDMCJCN/view
+https://www.canva.com/design/DAGLT00LiHs/BkMYrZi-nZCqJ-O2ndmf1g/view?utm_content
+Artistic team
+MANUEL PALENQUE
+
+
+
+
+9
+
+Electronic engineer and creative technologist working at the intersection of art, science, and technology. With over 15 years of experience, he develops electronic, audiovisual, and interactive systems across artistic, cultural, and scientific contexts.
+Since 2007, he has worked independently in the multimedia field, creating interactive installations, stage environments, experimental interfaces, and custom technological systems for artists, institutions, and large-scale public events. His practice is grounded in electronics, embedded systems, sound and video technologies, and real-time interaction, developed through a research-driven and hands-on approach.
+He is the cofounder and coordinator of DATARAIZ.io, a platform dedicated to the intersection of art, science, and technology. Currently, Martín works in the biotechnology industry, where he leads the development of innovative technological systems. His work focuses on electronics, automation, and systems engineering, integrating scientific research, engineering design, and interdisciplinary collaboration.
+Throughout his career, he has studied and trained in electronic arts, design, and sound technologies, shaping a multidisciplinary practice that bridges technical rigor and artistic exploration.
+
+Artistic team
+MARTÍN LÓPEZ PALERMO
+
+
+
+
+
+10
+
+Lolo Armendariz is a programmer, visual artist, and co-founder of Holaplan, an interactive design studio focused on creating experiences through new technologies. His work operates within the field of multimedia and interactive design, using programming as his primary expressive tool.
+Guided by the philosophy of “creating the brush in order to paint with it,” Lolo explores the plasticity of code, generative art, and figuration within digital aesthetics. His artistic research investigates the tension between the operative and the dysfunctional, influenced by his background in hardware research and VJ culture.
+Among his most notable projects is the series “Karne” (Meat Simulations), a body of work in which he generates synthetic organic textures exclusively through code and shaders, without the use of external images, inviting reflection on the intersection between the biological and the technological.
+https://www.instagram.com/loloarmdz/
+Artistic team
+Lolo Arendariz
+
+
+
+
+11
+
+Artistic team
+Agustín Colli
+
+
+Agustin Colli work is characterized by the exploration and intersection of diverse technologies and performing arts disciplines. Their practice encompasses real-time video (VJ), digital lighting, electronic music, and art installations. They frequently collaborate across different scenic languages, having developed theater productions for the Teatro Colón’s CETC, Teatro Maipo, and Tecnópolis, as well as working with various directors and dance collectives, including Nicolas Poggi, Jesus Guiraldi, and the UNA Company.
+Since 2016, Agustin has been a member of the SETUP VISUAL collective, a group focused on the research and development of stage technology. Through the collective, they have designed visual productions for major artists such as Nicki Nicole, Maria Becerra, and Wos. In 2018, they launched their own solo scenic project, fusing audiovisual resources into a live set featuring music and synchronized pixel LED lighting.
+
+https://www.instagram.com/setup.visual/
+
+
+12
+
+Artistic team
+Juan Martin Cesali
+
+
+Juan Martín Sesali Maydana is a Creative Technologist based in Buenos Aires, distinguished as a pioneer in the Latin American community for his long-standing exploration of Artificial Intelligence and Machine Learning in artistic processes. Holding a degree in Electronic Arts from UNTREF after initially studying Computer Engineering, he has spent years researching the convergence of code, generative systems, and human expression, establishing himself as a key figure at the intersection of art and technology in the region.
+
+As a versatile developer and "tech tinkerer," Juan creates comprehensive solutions that bridge the virtual and physical worlds. His expertise spans from building interactive web applications for museums and deploying custom IoT hardware to developing software with React, Node.js, and Electron. Drawing on previous experience in graphic design and frontend development, he approaches every project—whether it’s a complex light installation or a sound system sync—with a research-driven mindset, leveraging both hardware and software to craft unique, immersive experiences.
+https://juanm.art
+
+
+13
+
+Senior innovation researcher at the Universidad Politécnica de Madrid and cultural process designer, whose practice is grounded in a systemic meta-design architecture developed through her doctoral thesis (1) on the creation of Living Labs. Ivana has over 15 years of experience, and her work articulates transdisciplinary approaches to the conceptualisation, collective implementation, and deployment of evidence-based technological interventions, understanding art and creativity as spaces for situated experimentation and knowledge production.
+Through the design of participatory devices and methodologies, she explores notions such as territory, ecosystem, and agency (2), activating processes that connect bodies, territories, and technologies through a relational logic. Based in Europe since 2016, her practice unfolds across living lab environments, artistic residencies, and collaborative innovation projects, where research and innovation, artistic creation, and mediation operate as a continuous process. She is currently Manager of the LifeSpace Living Lab at the University.
+Artistic team
+Ivana Lombroni
+
+
+
+
+14
+
+
+Project synopsis
+
+
+
+15
+
+A multi-channel generative audiovisual installation. An artistic intervention in which screens and sound combine to create focal points of attention in space, enabling the experience of vagar. A public, co-created and process-based intervention embedded in the Évora region, presented not as a closed event but as a living ecosystem that is activated through the presence, pause and drifting of those who inhabit and move through the space. A performative artistic intervention in which the very act of living and inhabiting the space continuously recreates the work itself.The installation consists of a set of outdoor LED screens deployed within a natural environment, organized into 3 to 5 sections with a total display area of approximately 27 m². The screens are installed in a vertical orientation using self-supporting structures placed directly on the ground. The installation is temporary and requires technical planning in coordination with the equipment provider to organize and execute the assembly.
+
+Each screen is accompanied by a dedicated loudspeaker, enabling spatially distributed sound that corresponds to the visual content of each section. LED screens and audio systems are wired to a central technical rack, which houses a computer responsible for processing sensor data and generating real-time visuals and multichannel audio. The entire setup functions as an integrated audiovisual system, where sensor inputs dynamically modulate both image and sound across the installation.
+
+The installation may incorporate atmospheric effects, such as a haze or fog machine, to enhance the volumetric perception of light emitted by the LED screens and reinforce the spatial presence of the visuals within the environment.
+
+The system 
+16
+
+This proposal engages Évora 27’s vision of vagar through the dynamics of fluid behavior. Drawing on the principles of laminar flow, it introduces a physical logic and an ethics of movement based on non-interruption, non-collision, and non-acceleration. From this framework emerges a technical–conceptual device: cognitive laminar flow. This device informs both the creation and the activation of the artistic intervention, shaping how participants and visitors attend, perceive, and experience vagar firsthand. It operates as a mechanism for simultaneously deconstructing and reconfiguring modes of attention, circulation, and consumption.
+The project is conceived as a situated creation lab that explores how vagar can foster states of attentional continuity, deep perception, and non-reactive thought. Rather than pursuing accelerated production or predefined outcomes, LAMINAR unfolds within a slow, attentive, and process-driven temporality, where artistic practice becomes a shared experience and a form of collective learning. Évora is not treated as a mere backdrop, but as an active infrastructure; one that can host contemporary practices engaging the body, technology, and the specific conditions of place.
+Artificial intelligence is integrated as an invisible mediating infrastructure: systems capable of sensing presence, movement, pauses, and non-instrumental trajectories. These systems are not designed to optimize behavior or direct action, but to respond sensitively to the rhythms of vagar. Here, technology does not intensify or accelerate experience; instead, it filters noise, reduces friction, and enables cognitive energy to circulate in a continuous and shared way.
+
+Artistic Statement 
+LAMINAR understands the environment as a relational field in constant transformation, and the artistic intervention as an open, mutable, and situated ecosystem activated by the presence, pauses, and wandering of those who inhabit or pass through it. The public is not positioned as a passive audience; rather, their mode of being, their way of moving, pausing, and dwelling, becomes the gesture that sets the work in motion and continuously reshapes it.
+In this way, the proposal frames Évora as a territory for cultural experimentation, where vagar, attention, and technology intersect to rehearse new ways of relating to time, the body, and space. These explorations align with the values of care, cultural sustainability, and critical inquiry that underpin the vision of Évora 27.
+The core question driving LAMINAR is whether the dominant logic of technology can be reversed: can artificial intelligence operate as a mechanism for disconnection and containment? Our aim is for tech & AI to function as a flow stabilizer—absorbing technical complexity (the “how”) and filtering the city’s external noise. By creating a protective void in which the machine manages processual friction, the project seeks to allow humans to recover a state of wandering through availability: using technology to shield attention and restore the possibility of free, deep, and laminar intellectual movement.
+
+
+
+
+17
+
+The project is conceived as an open, horizontal lab, free from disciplinary hierarchies or predefined roles. It brings together a diverse group of participants (artists, developers, technicians, and local residents) forming a working collective grounded in knowledge exchange and co-creation.
+The artistic team will provide a shared toolkit that brings together a range of technological resources, including sensors, detection systems, open creative programming, and a non-accelerationist AI use protocol. Combined with a methodology focused on exploration, experimentation, and learning through practice, this toolkit will enable the collective co-creation of materials and components to be integrated into the artistic intervention.
+
+
+Methodological framework 
+18
+
+1. Intersectoral workshop on situated creation and citizen participation
+A collective working space that brings together art, technology, academic knowledge, and lived experience through an intersectoral approach. The workshop brings together artists, technical practitioners, cultural agents, and members of the local community to explore vagar as an urban, embodied, and relational practice, weaving together diverse forms of knowledge and ways of inhabiting the territory.
+Citizen participation is not approached as consultation or mediation, but as active co-production within the creative process. Everyday movements, gestures, routes, and experiences are incorporated as core material of the work itself.
+2. Technical development and creation of responsive systems for the artistic intervention
+This phase focuses on the design, experimentation, and integration of technological devices and sensitive digital systems (including audiovisual components, sensors, data processing and artificial intelligence) as a foundation for artistic creation.
+Technical and poetic dimensions are deliberately intertwined to develop a system capable of responding to presence, movement, and the rhythms of those who inhabit the space, enabling the subsequent activation of the performative intervention. Technology is conceived as an expressive infrastructure rather than an end in itself, mediating the relationship between body, space, and aesthetic experience.
+3. Artistic research, documentation, and cultural transfer
+This activity focuses on the development of a toolkit to support the workshop process, alongside the generation of knowledge emerging from the creative experience through documentation, reflection, and systematization as a form of situated artistic practice.
+By extending the project beyond the specific intervention, this phase generates transferable insights and an adaptable model that can be applied in other cultural and territorial contexts, strengthening the project’s European dimension and its potential for continuity.
+
+Core activities 
+19
+
+Visitors & passers-by:
+Members of the general public who interact with the intervention in a spontaneous way, whose presence and ways of moving through the space activate the performative system.
+ Local artists & technical profiles:
+Live arts practitioners and technology professionals who actively participate in processes of experimentation, co-creation, and situated artistic research.
+Local community
+Citizens involved as active agents in the co-creation process through workshops, contributing their everyday experience of the territory and activating participatory dynamics linked to the concept of VAGAR.
+Target audience
+LAMINAR brings together a diverse audience that integrates artistic creation, civic participation, and public experience, reinforcing an inclusive, situated, and intersectoral approach.
+20
+
+
+Implementation 
+Through a dual structure of pre-production and on-site activation, the project aligns conceptual depth and creative experimentation with technical robustness and transferability.
+
+
+21
+
+This phase spans three months and takes place prior to the team’s arrival in Évora in Argentina. It establishes the conceptual, technical, and methodological foundations of the artistic intervention. During this period, the core artistic team works in close collaboration with the project’s partner organizations.
+A.1.1. Workshop planning and preparation of materials
+In parallel, the project methodology is defined as an artistic Living Lab, structuring co-creation dynamics, workshop formats, exploration timelines, and modes of integration between body, technology, and narrative. The methodology is conceived as a flexible and replicable framework, oriented toward experimentation, collective learning, and the situated production of knowledge.
+A.1.2. Territorial research and situational logistics
+This phase includes in-depth logistical and pre-production work focused on researching the geography, history, and socio-spatial characteristics of the site of intervention. This analysis is essential for identifying the most appropriate location and for establishing a meaningful dialogue between the project’s guiding concepts and the surrounding environment. The objective is for the space to function not merely as a container, but as an active agent that anchors the conceptual framework of the project in local reality.
+A.1.3. Development of interactive didactic devices (software toolkit & interfaces)
+The technological systems and AI architectures to be used in the artistic intervention are designed, tested, and configured during this phase. These include sensors, interactive devices, and digital architectures capable of responding in real time to presence and movement.
+
+A.1. Pre-production and methodological design phase (3 months) 
+This stage ensures the stability, adaptability, and safety of the systems, as well as their suitability for different urban and public-space contexts. It enables the project to reach the public activation phase with a technically mature and methodologically solid proposal, while leaving the artistic outcomes open and emergent.
+A.1.4. Testing and validation of tools and workshop activities
+A dedicated testing and validation phase is carried out for the technological tools, interactive didactic devices, and the working dynamics of the intersectoral workshop. This process assesses usability, system stability, and coherence between the technical components (sensors, interfaces, and AI architectures) and the proposed co-creation methodologies.
+Testing is conceived as an iterative process that refines and secures both technical performance and participatory dynamics, ensuring that the tools effectively support collective exploration, active participation, and meaningful technological integration. This phase reduces technical and methodological risks and helps guarantee a fluid, open experience during the on-site activation in Évora.
+A.1.5. Travel planning and logistics
+Organization and coordination of travel, accommodation, and logistical requirements for the artistic and technical teams, in close coordination with local partners. This activity ensures the team’s timely arrival, proper installation, and operational readiness on site, including the transportation of technical devices, sensitive equipment, and materials required for the workshop and the artistic intervention.
+
+22
+
+The ten-day on-site implementation phase marks the project’s public activation, bringing together intersectoral collaboration, technological development, and citizen participation in a situated, open, and performative artistic experience.
+A.2.1. Team arrival and local onboarding in Portugal
+Reception and activation of the artistic and technical team on site.
+A.2.2. Site scouting and spatial analysis
+On-site exploration of the spaces designated by the organizing body for the artistic intervention, assessing spatial characteristics, patterns of movement, environmental conditions, and relationships with the surrounding context.
+This scouting phase is essential for confirming the final location of the intervention and for refining the dialogue between the project’s conceptual framework, the behavior of the space, and the technical and performative possibilities of the scenic device.
+A.2.3. Installation of the performative device (on-site installation)
+Installation and configuration of the performative setup and its associated technological systems within the selected space. This phase integrates audiovisual structures, sensors, interfaces, and real-time processing systems, ensuring their safe operation and proper adaptation to a public environment. 
+A.2.4. Workshop – Day 1: conceptual foundations and introduction to devices
+The first day of the intersectoral workshop focuses on sharing the project’s conceptual foundations and introducing the educational and technological devices developed for the process.
+
+
+A.2. On-site implementation phase (10 days) 
+This session establishes a shared framework of understanding and enables participants to engage critically with the tools, setting the stage for collective experimentation. Guided by a common prompt, participants explore vagar across its dimensions of time, space, and materiality, generating actions, gestures, sounds, and narratives that emerge from the intersection of body, technology, and environment.
+A.2.5. Workshop – Day 2: collective creation with didactic devices
+A full day dedicated to hands-on exploration and collective creation through the use of interactive didactic devices. Participants experiment with sensors, interfaces, and embodied dynamics to investigate how movement, presence, and trajectories affect the digital system.
+The focus is on open experimentation, situated learning, and the generation of creative material that feeds directly into the development of the artistic intervention.
+A.2.6. Workshop – Day 3: collective creation with the performative device
+Integration of previous learnings within the performative device installed in the public space. Participants work directly with the system in its real context, exploring the relationship between body, technology, and urban or heritage space.
+This stage directly connects the workshop with the artwork itself, dissolving the boundary between training process, artistic creation, and public activation.
+A.2.7. Fine-tuning of the audiovisual performative intervention
+Final adjustments and calibration of the audiovisual performative system, refining technical parameters, responsive behaviors, and the system’s sensitivity to public presence.
+This phase consolidates the intervention as a living, open work, ready to be fully activated through the wandering, pauses, and trajectories of those who inhabit and move through the space during the exhibition period.
+
+
+23
+
+The artistic intervention is conceived as a dynamic, flexible, and permeable device, one that can not only travel to other cities, but also transform through its interaction with them. While its structure allows the artistic intervention to be implemented without repeating the initial workshop, through an agile setup and technical calibration—the focus lies on its capacity to absorb and respond to each new environment.
+With each iteration, the piece does not simply replicate its original form; instead, it operates as an open structure that gradually accumulates layers. Visual and sonic elements from each new site are incorporated and overlaid onto previous records. This process of accumulation generates a moving cartography, in which the present of each location is added to the memory of those that came before.
+
+Transferability & scalability 
+Activating the memory of the journey: Turning the work into an evolving audiovisual logbook that grows in complexity with each destination.
+Fostering local belonging: By integrating the immediate surroundings, local audiences can recognize themselves within the project’s broader narrative.
+Enhancing scalability: Maintaining a lightweight, adaptable technical structure without sacrificing conceptual depth, allowing the work to operate as a performative installation that evolves as it travels.
+Expanding the sensitive territory: Bringing the experience of vagar—understood as a resistance to productive haste—into different contexts, while accumulating the traces left by each place.
+A series of artistic decisions 
+to achieve
+
+The artistic intervention moves beyond the logic of a simple tour to become a nomadic platform that carries with it the imprints of the places it inhabits, offering an experience that is both deeply situated and intrinsically connected to its origin.
+
+24
+
+
+Partners and collaborations
+
+
+25
+
+Quintuple Helix Model
+
+This approach fosters a situated, non-hierarchical synthesis of artistic creation, technological development, and open innovation, deeply rooted in citizen participation and the urban–environmental context. Rather than assembling partners based on functional roles, the project interlaces practices—sonic, visual, methodological, and pedagogical—that co-evolve within an ecosystem of shared experimentation. Each partner contributes a distinct perspective that, through engagement with the local community and the territory, strengthens the project’s capacity for cultural innovation, collective learning, and enduring impact
+
+
+to articulate collaboration within a Living Lab context
+
+
+26
+
+SetUp Visual (Argentina)
+SetUp Visual is a visual creation collective specializing in digital arts, generative visuals, lighting design, and interactive installations. Their practice focuses on the relationship between image, space, and technology in both performative and urban contexts.
+Within the project, SetUp Visual participates as an artistic–technological partner, contributing its expertise in the design and development of responsive visual and spatial systems that translate real-time data into situated perceptual experiences. Their work will inform the creation of generative visuals, lighting devices, and visual architectures that respond to presence, movement, pauses, and non-instrumental bodily trajectories within the defined environment.
+
+FUTURX (Argentina)
+FUTURX is a research and creation platform operating at the intersection of sound, live arts, and contemporary technologies, with a strong focus on listening, improvisation, and open systems as drivers of artistic production.
+Within the project, FUTURX participates as a collaborator during the methodological design phase, contributing to the development of a protocol for the critical use of artificial intelligence. Their input brings a specialized perspective on the sonic and perceptual dimensions of the project. FUTURX’s role centers on sound as a sensitive and relational material, carefully avoiding overlap with the visual and spatial layers developed by other partners.
+
+
+Universidad Politécnica de Madrid (Spain)
+The Universidad Politécnica de Madrid participates as an academic and methodological partner, contributing its expertise in research, innovation, and knowledge transfer in the fields of design, creativity, and participatory processes.
+Through the Innova Hub UPM at the School of Industrial Design, UPM will take part in the creation, structuring, and definition of the project’s methodology, ensuring conceptual coherence, pedagogical robustness, and adaptability to other contexts. The university supports the process from a perspective of applied and situated research, integrating tools from innovation design, creativity, and experiential learning.
+As part of its contribution, a methodological validation of the developed toolkit will be carried out within the Bachelor’s Degree in Industrial Design and Product Development. This validation will involve students in experimental, non-curricular learning dynamics connected to the project, generating transferable insights for other educational and cultural settings.
+
+27
+
+
+Artistic objectives
+
+
+28
+
+To activate VAGAR as a situated artistic practice, fostering a non-urgent relationship with the body, thought, and the urban territory of Évora.
+To explore the concept of cognitive laminar flow as an alternative to contemporary states of attentional fragmentation, generating experiences of perceptual and reflective continuity.
+To research non-accelerationist uses of artificial intelligence, employing it as a filter and support to reduce friction, informational noise, and overstimulation.
+To develop a living, open-ended artistic intervention, in which live arts and interactive systems respond in real time to human presence, generating a performative ecosystem that mutates with each activation.
+To promote collective and interdisciplinary creation processes, encouraging horizontal collaboration among artists, technicians, and local communities as a constitutive part of the artistic act.
+To explore new relationships between body, technology, and artificial intelligence, using digital systems as expressive and relational materials to reflect on the shared use of public space and contemporary European cultural narratives.
+To democratize access to technological art by fostering horizontal participation, ensuring the project remains open and accessible to the entire community regardless of their background.
+
+
+
+Overall schedule for all project 
+
+
+30
+
+
+Images & other visual materials
+
+
+31
+
+
+Digital communication plan
+
+
+32
+
+Duration3M of pre-production.
+Communication objectiveTo make the project’s development visible by unfolding  its creative process, without announcing or anticipating a final outcome. Communication focuses on sharing questions, decisions, and detours, allowing audiences to approach the project from a position of curiosity and attentive accompaniment. Furthermore, it will be the time to call for applications to register for the workshop (up to 20 participants)
+ApproachAt this stage, communication functions as a threshold to the project, where anticipation is built through openness and hospitality rather than urgency. The emphasis is on inviting audiences to inhabit the process, without pressure or immediate calls to action.
+FormatsDigital posts, WIP images, visual notes, and conceptual prompts that introduce ideas such as wandering, slow time, and attention in an accessible way.
+TemporalityWeekly
+ChannelsInstagram · X (Twitter) · Project microsite · Newsletter
+Before / Preparing the Ground
+Opening the process & shaping a slow sense of anticipation
+
+
+33
+
+DurationTen days of on-site activation.
+Communication objectiveTo accompany the artistic intervention without competing with it or amplifying it in real time. The focus is on sensitively registering what unfolds (gestures, pauses, details, sounds, and fragments of conversation) rather than narrating the event as it happens.
+ApproachCommunication takes the form of a discreet, observant presence, privileging listening and attention over explanation. Content is intentionally minimal and fragmentary, allowing the experience itself to remain at the center.
+FormatsSelective visual and textual traces: detail-focused photographs, short phrases collected from participants, brief notes, and sound fragments. Many of these are first gathered in analogue form and later translated into the digital environment.
+TemporalityDaily, timed interventions, respecting the project’s logic of interaction and co-creation and embodied attention.
+ChannelsInstagram (primarily Stories) · Microsite
+During / Inhabiting the Experience
+Accompanying the activation without interfering
+
+
+34
+
+DurationPost-activation period (mid-term).
+Communication objectiveTo distill the lived experience into shared knowledge, avoiding prescriptive meanings or a single fixed interpretation. Here, communication serves as a catalyst for continuity, transferability, and future reactivation.
+ApproachThe focus shifts toward building an active memory that allows the project to remain available for reinterpretation and adaptation in other contexts, while preserving its situated and process-based nature.
+FormatsA living digital archive comprising visual documentation, reflective texts, emerging insights, and open questions. This phase also includes a documentary audiovisual piece that synthesizes the intervention and the resulting collective experience.
+TemporalityCurated and selective release, prioritizing reflection, organisation, and sense-making over immediacy.
+ChannelsProject microsite · Newsletter · Social media platforms (Instagram and X) as support for transfer and dissemination
+After / Distilling and transferring
+Transforming experience into active memory
+
+
+35
+
+
+Budget
+
+
+36
+
+
+Tabla y descripción Budget
+
+
+37
+
+
+Estimated expenses for project circulation
+
+
+38
